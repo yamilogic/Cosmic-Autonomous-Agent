@@ -28,10 +28,6 @@ Thumbs.db
 
 # Local Chrome auth profiles (runtime)
 chrome-login-profiles/
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
 .agents/teamwork/
-config.bat
 Cosmic-Browser/
 .scratch/

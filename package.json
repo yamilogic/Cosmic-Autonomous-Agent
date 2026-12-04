@@ -1,8 +1,8 @@
 {
-  "name": "orbit-dashboards-root",
+  "name": "cosmic-browser-root",
   "version": "1.0.0",
   "private": true,
-  "description": "Orbit Dashboards root proxy forwarding all commands to Building-cosmic",
+  "description": "Cosmic Browser root proxy forwarding all commands to Building-cosmic",
   "scripts": {
     "start": "npm --prefix Building-cosmic start",
     "start:cosmic": "npm --prefix Building-cosmic run start:cosmic",

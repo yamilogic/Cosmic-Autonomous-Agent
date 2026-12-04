@@ -17,7 +17,7 @@
 
 ## Architecture & Code Standards
 
-- **Repo**: Orbit-Dashboards / Cosmic-Browser
+- **Repo**: Cosmic-Browser
 - **Frameworks**: Electron, React, TypeScript, Vite.
 - **Hard Rule**: No source file > 300 lines (tests $\le 400$ lines).
 - **Profile Integration**:
