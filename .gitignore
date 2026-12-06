@@ -31,3 +31,9 @@ chrome-login-profiles/
 .agents/teamwork/
 Cosmic-Browser/
 .scratch/
+
+# Local tool checkouts & runtime config — each is its own independent project, not part of this repo
+haarness/
+.haarness/
+# Generated asset source library (the images this app actually bundles are committed inside Cosmic-Browser)
+moscot-assets/
