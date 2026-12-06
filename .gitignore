@@ -9,8 +9,6 @@ dist-electron/
 *.tsbuildinfo
 
 # Env & secrets (keep .env.example)
-.env
-.env.*
 !.env.example
 
 # Logs & caches
@@ -37,3 +35,4 @@ haarness/
 .haarness/
 # Generated asset source library (the images this app actually bundles are committed inside Cosmic-Browser)
 moscot-assets/
+config.bat

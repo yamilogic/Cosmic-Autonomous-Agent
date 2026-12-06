@@ -5,9 +5,9 @@
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "scripts": {
-    "build": "tsc -p tsconfig.json",
-    "dev": "node --watch dist/server.js",
-    "start": "node dist/server.js",
+    "build": "node init && tsc -p tsconfig.json",
+    "dev": "node init && node --watch dist/server.js",
+    "start": "node init && node dist/server.js",
     "test": "node --test dist/tests/*.test.js"
   },
   "dependencies": {
